@@ -1,0 +1,22 @@
+{
+  "name": "gestureverse",
+  "version": "1.0.1",
+  "description": "AR Hand Gesture Drawing & Superpower System - Browser-based real-time AR",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "lint": "eslint src --ext .js"
+  },
+  "keywords": ["ar", "hand-tracking", "mediapipe", "webgl", "threejs", "gesture"],
+  "author": "GestureVerse",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "eslint": "^9.0.0"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}

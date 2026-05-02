@@ -1,0 +1,13 @@
+# GestureVerse Python Backend Dependencies
+# Optional: Only needed if using Python server instead of static hosting
+
+# HTTP server (built-in, no install needed)
+# Python 3.8+ recommended
+
+# Development utilities
+watchdog>=3.0.0      # File watching for auto-reload
+python-dotenv>=1.0.0 # Environment variable management
+
+# Optional: For advanced features
+pillow>=10.0.0       # Image processing for server-side effects
+numpy>=1.24.0        # Numerical operations
